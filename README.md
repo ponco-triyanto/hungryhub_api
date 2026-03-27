@@ -29,7 +29,7 @@ The API supports:
 ### 1. Clone Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ponco-triyanto/hungryhub_api.git
 cd hungryhub_api
 ```
 
